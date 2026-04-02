@@ -21,7 +21,7 @@ class Settings(BaseSettings):
     embedding_base: str = Field(default="http://localhost:8081", description="Embedding服务基础URL")
     embedding_endpoint: str = Field(default="/embed", description="Embedding服务路由")
     embedding_model: str = Field(default="local-model", description="Embedding模型名称")
-    embedding_dim: int = Field(default=768, description="Embedding向量维度")
+    embedding_dim: int = Field(default=1024, description="Embedding向量维度")
     embedding_timeout: float = Field(default=120.0, description="Embedding请求超时时间(秒)")
     embedding_batch_size: int = Field(default=100, description="Embedding批量大小限制")
 

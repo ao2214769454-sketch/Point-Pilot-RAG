@@ -28,3 +28,9 @@ pillow>=10.0.0
 
 # HTTP请求
 httpx>=0.25.0
+
+# Embedding服务依赖
+fastapi>=0.100.0
+uvicorn>=0.23.0
+sentence-transformers>=2.2.0
+torch>=2.0.0
